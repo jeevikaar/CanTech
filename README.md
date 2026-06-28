@@ -179,7 +179,7 @@ http://127.0.0.1:8000/
 ## 👨‍💻 Team Members
 
 - Jeevika R
-- Team Members
+- Team Members:T HARSHITHA, KARON JOANNA S, KARTHIGA A
 
 **Department:** Computer Science and Engineering  
 **Institution:** Rajalakshmi Institute of Technology
